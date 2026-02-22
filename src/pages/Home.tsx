@@ -2,11 +2,13 @@ import './Home.css'
 
 export default function Home() {
   return (
-    <main className="home">
-      <h1 className="home-title">Hola, soy desarrollador web</h1>
-      <p className="home-subtitle">
-        Creo experiencias digitales con código.
+    <section className="home fade-in">
+      <p className="home-kicker">Portfolio</p>
+      <h1 className="home-title">Hola, soy Jorge. Construyo productos web claros y elegantes.</h1>
+      <p className="home-description">
+        Esta es la primera versión de mi sitio. Muy pronto iré añadiendo proyectos, experiencia y
+        formas de contacto.
       </p>
-    </main>
+    </section>
   )
 }

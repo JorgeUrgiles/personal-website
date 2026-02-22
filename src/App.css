@@ -1,12 +1,15 @@
-.app {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
+.site-shell {
+  min-height: 100dvh;
 }
 
-#root {
-  max-width: 100%;
-  margin: 0;
-  padding: 0;
-  text-align: left;
+.site-main {
+  width: min(960px, 92vw);
+  margin: 0 auto;
+  padding: 3rem 0;
+}
+
+@media (max-width: 780px) {
+  .site-main {
+    padding: 2rem 0;
+  }
 }
